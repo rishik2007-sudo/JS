@@ -1,4 +1,4 @@
-/*console.log("Hello World");
+console.log("Hello World");
 console.log("Rishik");
 let a=5;
 let b=8;
@@ -557,7 +557,7 @@ changeColor("red",1000,() => {
 
 
 
-/*setTimeout(function(){
+setTimeout(function(){
   h1.style.color="red";
 },1000);
 
@@ -569,7 +569,7 @@ setTimeout(function(){
 
 setTimeout(function(){
   h1.style.color="yellow";
-  },3000);*/
+  },3000);
 
 let btn=document.querySelector("button");
 
